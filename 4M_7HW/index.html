@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Галерея</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header__container">
+      <h2>Галерея</h2>
+      <nav class="header__nav">
+        <ul class="header__menu">
+          <li class="header__menu-link">
+            <a class="open" href="#">Создать</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="gallery">
+    <div class="container">
+      <div class="search-box">
+        <input type="text" id="searchInput" class="input1" />
+        <button onclick="searchPhotos()" class="look">Поиск</button>
+      </div>
+      <div class="row"></div>
+    </div>
+  </section>
+
+  <div class="modal">
+    <div class="backdrop"></div>
+    <div class="model__content">
+      <div class="modal__head">
+        <h2 class="model__head">Создать</h2>
+        <button class="model__head-btn">&times;</button>
+      </div>
+      <form class="modal__body">
+        <input type="file" name="image" id="image" />
+        <input type="text" name="desctiption" id="desctiption" placeholder="описание" />
+        <input type="text" name="title" id="title" placeholder="title" />
+        <input type="text" name="price" id="price" placeholder="price" />
+        <button type="submit">Создать</button>
+      </form>
+      <div id="preview"></div>
+    </div>
+  </div>
+
+  <script src="./main.js"></script>
+</body>
+</html>
+    
